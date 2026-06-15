@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pre-class · The 4 Ps &amp; SWOT of Mobile Marketing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#221A2E; --ink-soft:#5A5168; --ink-faint:#8B8398;
+  --surface:#FBFAFF; --card:#FFFFFF;
+  --violet:#6C3FE0; --violet-deep:#4B27A6; --violet-tint:#F1ECFE;
+  --teal:#08B89D; --teal-tint:#E2F7F3;
+  --coral:#FF6A5A; --coral-tint:#FFEDEA;
+  --amber:#E8920C; --amber-tint:#FCF0DC;
+  --red:#E5484D;
+  --line:#ECE7F4; --shadow:0 6px 24px rgba(54,30,110,.08); --shadow-lg:0 14px 40px rgba(54,30,110,.14);
+  --r:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; background:var(--surface); color:var(--ink);
+  font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.62; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:880px; margin:0 auto; padding:0 22px 90px;}
+h1,h2,h3,.disp{font-family:"Space Grotesk","Inter",sans-serif; letter-spacing:-.01em;}
+a{color:var(--violet-deep);}
+.eyebrow{font-family:"Space Grotesk",sans-serif; text-transform:uppercase; letter-spacing:.18em; font-size:.72rem; font-weight:600; color:var(--violet);}
+
+/* ---------- HERO ---------- */
+.hero{
+  background:linear-gradient(150deg,#2B1B57 0%,#4B27A6 55%,#6C3FE0 100%);
+  color:#fff; border-radius:0 0 30px 30px; padding:40px 22px 46px; position:relative; overflow:hidden;
+}
+.hero .inner{max-width:880px; margin:0 auto; position:relative; z-index:2;}
+.hero .eyebrow{color:#C9B8FF;}
+.hero h1{font-size:2.25rem; line-height:1.12; margin:.5rem 0 .6rem; font-weight:700;}
+.hero p.lead{color:#E4DBFF; font-size:1.05rem; max-width:60ch; margin:0;}
+.badges{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px;}
+.badge{background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.22); color:#fff;
+  padding:6px 13px; border-radius:999px; font-size:.8rem; font-weight:500; backdrop-filter:blur(4px);}
+.phone-glow{position:absolute; right:-70px; top:-60px; width:260px; height:260px; border-radius:50%;
+  background:radial-gradient(circle,rgba(8,184,157,.55),transparent 65%); filter:blur(8px); z-index:1;}
+.phone-glow.two{right:120px; top:140px; width:180px; height:180px;
+  background:radial-gradient(circle,rgba(255,106,90,.4),transparent 65%);}
+
+/* ---------- OUTCOMES ---------- */
+.outcomes{background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.20);
+  border-radius:16px; padding:16px 18px; margin-top:22px;}
+.outcomes b{display:block; font-family:"Space Grotesk",sans-serif; font-size:.8rem; letter-spacing:.06em;
+  text-transform:uppercase; color:#C9B8FF; margin-bottom:8px;}
+.outcomes ul{margin:0; padding-left:18px; color:#EFE9FF; font-size:.94rem;}
+.outcomes li{margin:3px 0;}
+
+/* ---------- SECTIONS ---------- */
+section{margin-top:46px;}
+.sec-head{display:flex; align-items:center; gap:12px; margin-bottom:6px;}
+.sec-num{font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:.95rem; color:#fff;
+  background:var(--violet); width:34px; height:34px; border-radius:11px; display:grid; place-items:center; flex:0 0 auto;}
+h2{font-size:1.5rem; margin:.1rem 0;}
+.sec-intro{color:var(--ink-soft); font-size:1.02rem; margin:.3rem 0 0;}
+
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--r); box-shadow:var(--shadow); padding:22px 24px;}
+.note{background:var(--violet-tint); border:1px solid #E4D8FB; border-radius:14px; padding:14px 16px; font-size:.95rem; color:#3C2C66;}
+.note .lbl{font-family:"Space Grotesk",sans-serif; font-weight:600; text-transform:uppercase; letter-spacing:.1em; font-size:.7rem; color:var(--violet); display:block; margin-bottom:4px;}
+.quote{font-size:1.05rem; line-height:1.55; color:var(--ink); border-left:4px solid var(--teal); padding:4px 0 4px 18px; margin:0;}
+.quote cite{display:block; font-style:normal; font-size:.85rem; color:var(--ink-faint); margin-top:8px;}
+
+/* ---------- 4 Ps TILES ---------- */
+.p-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:18px;}
+.p-tile{background:var(--card); border:1px solid var(--line); border-radius:var(--r); box-shadow:var(--shadow); padding:20px; transition:transform .18s ease, box-shadow .18s ease; position:relative;}
+.p-tile:hover{transform:translateY(-3px); box-shadow:var(--shadow-lg);}
+.p-tile .tag{display:inline-flex; align-items:center; gap:8px; font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:1.12rem;}
+.p-dot{width:30px; height:30px; border-radius:9px; display:grid; place-items:center; color:#fff; font-weight:700; font-size:.95rem;}
+.p-tile h3{margin:.55rem 0 .35rem; font-size:1.04rem;}
+.p-tile p{margin:0 0 .55rem; font-size:.93rem; color:var(--ink-soft);}
+.p-tile .ex{background:var(--surface); border:1px dashed var(--line); border-radius:12px; padding:11px 13px; font-size:.86rem;}
+.p-tile .ex b{font-family:"Space Grotesk",sans-serif; color:var(--violet-deep); display:block; margin-bottom:3px; font-size:.74rem; letter-spacing:.06em; text-transform:uppercase;}
+.p1 .p-dot{background:var(--violet);} .p2 .p-dot{background:var(--teal);}
+.p3 .p-dot{background:var(--amber);} .p4 .p-dot{background:var(--coral);}
+
+/* ---------- SWOT GRID ---------- */
+.swot{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:18px;}
+.swot-box{border-radius:var(--r); padding:18px 18px 8px; color:#fff;}
+.swot-box h3{margin:0 0 4px; font-size:1.06rem; display:flex; align-items:center; gap:9px;}
+.swot-box .k{width:26px; height:26px; border-radius:8px; background:rgba(255,255,255,.22); display:grid; place-items:center; font-weight:700; font-size:.85rem;}
+.swot-box .sub{font-size:.74rem; opacity:.85; text-transform:uppercase; letter-spacing:.08em; font-family:"Space Grotesk",sans-serif;}
+.swot-box ul{margin:8px 0 12px; padding-left:18px; font-size:.88rem;}
+.swot-box li{margin:5px 0;}
+.sw-s{background:linear-gradient(160deg,#0BAB91,#08866f);}
+.sw-w{background:linear-gradient(160deg,#E8920C,#C2730A);}
+.sw-o{background:linear-gradient(160deg,#7B4EE6,#4B27A6);}
+.sw-t{background:linear-gradient(160deg,#EE5A5F,#C53438);}
+
+/* ---------- INTERACTIVE SHELL ---------- */
+.activity{background:var(--card); border:2px solid var(--violet-tint); border-radius:var(--r); box-shadow:var(--shadow); padding:22px 22px 24px; margin-top:18px;}
+.activity .a-top{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:4px;}
+.activity .a-title{font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:1.12rem; display:flex; align-items:center; gap:10px;}
+.a-icon{width:30px; height:30px; border-radius:9px; background:var(--violet); color:#fff; display:grid; place-items:center; font-size:.95rem;}
+.a-instr{color:var(--ink-soft); font-size:.92rem; margin:.2rem 0 14px;}
+.score-pill{font-family:"Space Grotesk",sans-serif; font-weight:600; font-size:.85rem; background:var(--violet-tint); color:var(--violet-deep); padding:6px 13px; border-radius:999px; white-space:nowrap;}
+.btn{font-family:"Space Grotesk",sans-serif; font-weight:600; font-size:.85rem; border:none; cursor:pointer; padding:9px 16px; border-radius:11px; background:var(--violet); color:#fff; transition:filter .15s ease, transform .1s ease;}
+.btn:hover{filter:brightness(1.06);} .btn:active{transform:scale(.97);}
+.btn.ghost{background:var(--violet-tint); color:var(--violet-deep);}
+.toolbar{display:flex; gap:10px; margin-top:16px; flex-wrap:wrap; align-items:center;}
+.done-msg{font-size:.9rem; font-weight:600; color:var(--teal); font-family:"Space Grotesk",sans-serif;}
+
+/* matcher */
+.match-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+.match-col h4{font-family:"Space Grotesk",sans-serif; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 9px;}
+.opt{display:block; width:100%; text-align:left; border:1.5px solid var(--line); background:var(--surface); color:var(--ink);
+  border-radius:12px; padding:11px 13px; margin-bottom:9px; cursor:pointer; font-size:.9rem; font-family:inherit; line-height:1.4; transition:all .14s ease;}
+.opt:hover:not(:disabled){border-color:var(--violet); background:#fff;}
+.opt:focus-visible{outline:3px solid #C9B8FF; outline-offset:2px;}
+.opt.sel{border-color:var(--violet); background:var(--violet-tint); box-shadow:0 0 0 3px rgba(108,63,224,.12);}
+.opt.matched{border-color:var(--teal); background:var(--teal-tint); color:#066b59; cursor:default;}
+.opt.matched::after{content:" ✓"; color:var(--teal); font-weight:700;}
+.opt.wrong{border-color:var(--red); background:var(--coral-tint); animation:shake .35s;}
+.opt:disabled{cursor:default;}
+.opt .pin{display:inline-block; font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:.72rem; color:#fff; background:var(--violet); border-radius:6px; padding:1px 7px; margin-right:7px; vertical-align:1px;}
+.opt.matched .pin{background:var(--teal);}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+
+/* swot sort */
+.sort-item{display:flex; flex-wrap:wrap; align-items:center; gap:8px; border:1.5px solid var(--line); border-radius:12px; padding:11px 13px; margin-bottom:10px; background:var(--surface); font-size:.9rem;}
+.sort-item .txt{flex:1 1 200px; min-width:140px;}
+.sort-item.done{background:#fff;}
+.cat-btns{display:flex; gap:6px; flex-wrap:wrap;}
+.cat-btn{font-family:"Space Grotesk",sans-serif; font-weight:700; font-size:.78rem; border:1.5px solid var(--line); background:#fff; color:var(--ink-soft); width:34px; height:34px; border-radius:9px; cursor:pointer; transition:all .13s ease;}
+.cat-btn:hover:not(:disabled){border-color:var(--violet); color:var(--violet);}
+.cat-btn:focus-visible{outline:3px solid #C9B8FF; outline-offset:2px;}
+.cat-btn.good{background:var(--teal); border-color:var(--teal); color:#fff;}
+.cat-btn.bad{background:var(--coral-tint); border-color:var(--red); color:var(--red); animation:shake .35s;}
+.cat-btn:disabled{cursor:default;}
+.verdict{margin-left:auto; font-size:.8rem; font-weight:600; font-family:"Space Grotesk",sans-serif;}
+.verdict.ok{color:var(--teal);}
+.legend{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:14px; font-size:.8rem;}
+.legend span{display:inline-flex; align-items:center; gap:6px; color:var(--ink-soft);}
+.legend i{width:14px; height:14px; border-radius:4px; display:inline-block;}
+
+/* mcq */
+.mcq{border-bottom:1px solid var(--line); padding:16px 0;}
+.mcq:last-child{border-bottom:none;}
+.mcq .q{font-weight:600; margin:0 0 11px; font-size:.97rem;}
+.mcq .q .qn{color:var(--violet); font-family:"Space Grotesk",sans-serif; margin-right:6px;}
+.choice{display:block; width:100%; text-align:left; border:1.5px solid var(--line); background:var(--surface); color:var(--ink);
+  border-radius:11px; padding:10px 13px; margin-bottom:8px; cursor:pointer; font-size:.9rem; font-family:inherit; transition:all .13s ease;}
+.choice:hover:not(:disabled){border-color:var(--violet);}
+.choice:focus-visible{outline:3px solid #C9B8FF; outline-offset:2px;}
+.choice.correct{border-color:var(--teal); background:var(--teal-tint); color:#066b59; font-weight:600;}
+.choice.incorrect{border-color:var(--red); background:var(--coral-tint); color:var(--red);}
+.choice:disabled{cursor:default;}
+.explain{font-size:.86rem; color:var(--ink-soft); background:var(--violet-tint); border-radius:10px; padding:10px 13px; margin-top:4px; display:none;}
+.explain.show{display:block;}
+.explain b{color:var(--violet-deep);}
+
+/* refs + footer */
+.refs{font-size:.82rem; color:var(--ink-soft);}
+.refs h3{font-size:.95rem; color:var(--ink);}
+.refs ul{padding-left:18px; margin:8px 0 0;}
+.refs li{margin:5px 0;}
+.bring{background:linear-gradient(150deg,#2B1B57,#4B27A6); color:#fff; border-radius:var(--r); padding:22px 24px; margin-top:30px;}
+.bring b{font-family:"Space Grotesk",sans-serif; font-size:1.1rem; display:block; margin-bottom:6px;}
+.bring p{margin:0; color:#E4DBFF; font-size:.95rem;}
+
+@media (max-width:680px){
+  .hero h1{font-size:1.8rem;}
+  .p-grid,.swot,.match-grid{grid-template-columns:1fr;}
+  .wrap{padding:0 16px 70px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important; transition:none !important; scroll-behavior:auto !important;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="phone-glow"></div>
+  <div class="phone-glow two"></div>
+  <div class="inner">
+    <div class="eyebrow">MKTG1419 · Week 9 · Pre-class Activity 1</div>
+    <h1>The 4 Ps &amp; SWOT of Mobile Marketing</h1>
+    <p class="lead">Work through this short guide before class, then test yourself with the matching, sorting and quick-check activities. Everything is self-marked — no scores are recorded.</p>
+    <div class="badges">
+      <span class="badge">⏱ ~25 min read</span>
+      <span class="badge">🧩 3 interactive activities</span>
+      <span class="badge">🇻🇳 Vietnam examples</span>
+    </div>
+    <div class="outcomes">
+      <b>By the end you should be able to</b>
+      <ul>
+        <li>Explain how each of the 4 Ps adapts to a mobile context</li>
+        <li>Apply the 4 Ps to a real Vietnamese brand</li>
+        <li>Build a SWOT analysis for a brand's mobile marketing</li>
+        <li>Tell internal factors (S/W) apart from external ones (O/T)</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- WARM-UP: WHAT IS MOBILE MARKETING -->
+  <section>
+    <div class="sec-head"><div class="sec-num">0</div><h2>First, what is mobile marketing?</h2></div>
+    <p class="sec-intro">A quick definition to anchor the rest of the activity.</p>
+    <div class="card" style="margin-top:16px;">
+      <p class="quote">Mobile marketing is the two-way (or multi-way) communication and promotion of an offer between a firm and its customers using a mobile medium, device or technology.
+        <cite>Adapted from Shankar &amp; Balasubramanian (2009, p.118)</cite></p>
+      <p style="margin:16px 0 0; color:var(--ink-soft); font-size:.96rem;">The key word is <b style="color:var(--ink)">two-way</b>. Unlike a billboard or a TV ad, mobile lets a brand and a customer talk back and forth — order, react, rate, share — anytime and anywhere. Marketers organise these interactions using the classic marketing mix: the <b style="color:var(--ink)">4 Ps</b>.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 1: THE 4 Ps -->
+  <section>
+    <div class="sec-head"><div class="sec-num">1</div><h2>The 4 Ps in a mobile context</h2></div>
+    <p class="sec-intro">McCarthy (1960) split the marketing mix into four levers — Product, Price, Place and Promotion. Mobile doesn't replace them; it reshapes what each one can do. We'll use <b>The Coffee House</b> (and a few other VN apps) as the running example.</p>
+
+    <div class="p-grid">
+      <div class="p-tile p1">
+        <span class="tag"><span class="p-dot">1</span> Product</span>
+        <h3>The app <em>is</em> part of the product</h3>
+        <p>Mobile products include both hardware devices <em>and</em> virtual apps and services — m-commerce, mobile wallets, mobile streaming and virtual assistants (Tong et al., 2020). Mobile emphasises the uniqueness of a product's <em>functions</em> (Chen, 2018).</p>
+        <div class="ex"><b>The Coffee House</b>The app itself adds value: order-ahead, "Bean" loyalty points, e-vouchers and app-only seasonal drinks you discover before they hit the menu board.</div>
+      </div>
+
+      <div class="p-tile p2">
+        <span class="tag"><span class="p-dot">2</span> Price</span>
+        <h3>Pricing becomes flexible &amp; targeted</h3>
+        <p>Price quality directly drives satisfaction (Chen, 2018). Mobile unlocks <em>freemium</em>, <em>dynamic</em> and <em>geo-conquesting</em> pricing — precision discounts aimed at a competitor's customers (Tong et al., 2020).</p>
+        <div class="ex"><b>Shopee &amp; MoMo</b>Shopee runs flash sales and app-only prices that change by the hour; MoMo cashback effectively lowers the price you pay at checkout.</div>
+      </div>
+
+      <div class="p-tile p3">
+        <span class="tag"><span class="p-dot">3</span> Place</span>
+        <h3>Location limits disappear</h3>
+        <p>Mobile removes "where you shop" as a barrier, so place matters less as a standalone driver (Chen, 2018). Channels include SMS, in-app ads, push notifications and omnichannel flows (Tong et al., 2020).</p>
+        <div class="ex"><b>Grab &amp; Bách Hóa Xanh</b>Grab's super-app puts a marketplace in your pocket; Bách Hóa Xanh lets you browse on mobile and pick up or get delivery — the store comes to you.</div>
+      </div>
+
+      <div class="p-tile p4">
+        <span class="tag"><span class="p-dot">4</span> Promotion</span>
+        <h3>Right message, right place, right time</h3>
+        <p>Promotion quality drives mobile use and satisfaction (Chen, 2018). Combining <em>timing × location</em> targeting can multiply coupon redemption many times over versus untargeted blasts (Tong et al., 2020).</p>
+        <div class="ex"><b>VietJet &amp; The Coffee House</b>VietJet pushes time-limited fare deals; The Coffee House sends personalised coupons based on past orders and "share a code, both get a drink" referrals.</div>
+      </div>
+    </div>
+
+    <div class="note" style="margin-top:18px;">
+      <span class="lbl">Watch out</span>
+      The 4 Ps overlap on mobile. A geo-fenced push offer is <b>Promotion</b> (the message), <b>Place</b> (the channel + location) and <b>Price</b> (the discount) all at once. That's the point — mobile blends them.
+    </div>
+  </section>
+
+  <!-- ACTIVITY A: MATCHING -->
+  <section>
+    <div class="activity">
+      <div class="a-top">
+        <div class="a-title"><span class="a-icon">🧩</span> Activity A · Match the concept</div>
+        <div class="score-pill" id="scoreA">0 / 7 matched</div>
+      </div>
+      <p class="a-instr">Tap a term on the left, then tap the description on the right that fits it. Correct pairs lock in green; wrong ones shake and reset.</p>
+      <div class="match-grid">
+        <div class="match-col"><h4>Term</h4><div id="A-terms"></div></div>
+        <div class="match-col"><h4>Description</h4><div id="A-defs"></div></div>
+      </div>
+      <div class="toolbar">
+        <button class="btn ghost" onclick="MM.reset('A')">↺ Reset</button>
+        <span class="done-msg" id="doneA"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: SWOT -->
+  <section>
+    <div class="sec-head"><div class="sec-num">2</div><h2>SWOT analysis of mobile marketing</h2></div>
+    <p class="sec-intro">SWOT audits where a brand stands. <b>Strengths</b> and <b>Weaknesses</b> are <em>internal</em> — things the brand controls. <b>Opportunities</b> and <b>Threats</b> are <em>external</em> — forces in the market the brand reacts to.</p>
+
+    <div class="swot">
+      <div class="swot-box sw-s">
+        <h3><span class="k">S</span> Strengths <span class="sub">internal +</span></h3>
+        <ul>
+          <li>Always-on, always-with-the-customer (ubiquity)</li>
+          <li>Personalised, two-way engagement</li>
+          <li>Location + timing precision</li>
+          <li>Rich first-party app data &amp; loyalty integration</li>
+          <li>"Sticky" branded apps build repeat use</li>
+        </ul>
+      </div>
+      <div class="swot-box sw-w">
+        <h3><span class="k">W</span> Weaknesses <span class="sub">internal −</span></h3>
+        <ul>
+          <li>App fatigue &amp; low retention after download</li>
+          <li>Onboarding friction — users must install &amp; sign up</li>
+          <li>Heavy reliance on UX, visual &amp; information design quality</li>
+          <li>Small screens limit content</li>
+          <li>Development &amp; maintenance cost</li>
+        </ul>
+      </div>
+      <div class="swot-box sw-o">
+        <h3><span class="k">O</span> Opportunities <span class="sub">external +</span></h3>
+        <ul>
+          <li>High smartphone penetration &amp; booming m-commerce in Vietnam</li>
+          <li>New mobile-born behaviours (micro-moments)</li>
+          <li>Partnerships (e.g. wallet + airline + retail tie-ups)</li>
+          <li>5G, AR and richer in-app experiences</li>
+          <li>Seamless omnichannel integration</li>
+        </ul>
+      </div>
+      <div class="swot-box sw-t">
+        <h3><span class="k">T</span> Threats <span class="sub">external −</span></h3>
+        <ul>
+          <li>Privacy rules &amp; platform policy shifts (app-tracking, cookies)</li>
+          <li>Intense super-app competition &amp; ad clutter</li>
+          <li>Consumer privacy concerns &amp; ad-blocking</li>
+          <li>Fast technology change ages features quickly</li>
+          <li>Security &amp; data-breach risk</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITY B: SWOT SORT -->
+  <section>
+    <div class="activity">
+      <div class="a-top">
+        <div class="a-title"><span class="a-icon">📥</span> Activity B · Sort into SWOT</div>
+        <div class="score-pill" id="scoreB">0 / 8 sorted</div>
+      </div>
+      <p class="a-instr">Read each statement about a Vietnamese brand's mobile marketing and tap S, W, O or T. Remember: S/W are internal, O/T are external.</p>
+      <div class="legend">
+        <span><i style="background:#0BAB91"></i>S — Strength</span>
+        <span><i style="background:#E8920C"></i>W — Weakness</span>
+        <span><i style="background:#7B4EE6"></i>O — Opportunity</span>
+        <span><i style="background:#EE5A5F"></i>T — Threat</span>
+      </div>
+      <div id="B-items"></div>
+      <div class="toolbar">
+        <button class="btn ghost" onclick="MM.resetSort()">↺ Reset</button>
+        <span class="done-msg" id="doneB"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITY C: MCQ -->
+  <section>
+    <div class="activity">
+      <div class="a-top">
+        <div class="a-title"><span class="a-icon">✅</span> Activity C · Quick checks</div>
+        <div class="score-pill" id="scoreC">0 / 4 answered</div>
+      </div>
+      <p class="a-instr">Pick the best answer. Feedback and a short explanation appear straight away.</p>
+      <div id="C-mcq"></div>
+    </div>
+  </section>
+
+  <!-- BRING TO CLASS -->
+  <div class="bring">
+    <b>Bring to class 💬</b>
+    <p>Pick one Vietnamese app you use (not The Coffee House). Jot down one example of each P for that brand, and one Strength and one Threat for its mobile marketing. We'll compare in the tutorial.</p>
+  </div>
+
+  <!-- REFERENCES -->
+  <section class="refs">
+    <h3>Key references</h3>
+    <ul>
+      <li>Chen, M. (2018). Improving the quality of mobile marketing and user satisfaction.</li>
+      <li>McCarthy, E. J. (1960). <em>Basic Marketing: A Managerial Approach.</em></li>
+      <li>Shankar, V. &amp; Balasubramanian, S. (2009). Mobile marketing: A synthesis and prognosis. <em>Journal of Interactive Marketing.</em></li>
+      <li>Tong, S., Luo, X. &amp; Xu, B. (2020). Personalized mobile marketing strategies. <em>Journal of the Academy of Marketing Science.</em></li>
+    </ul>
+    <p style="margin-top:12px;">Read beyond these bullets — review the full reference list in your Week 9 lecture notes.</p>
+  </section>
+
+</div>
+
+<script>
+const MM = (function(){
+  /* ---------- data ---------- */
+  const matchSets = {
+    A: [
+      {t:"Geo-conquesting", d:"Sending precision discounts to a rival brand's customers when they're near your store"},
+      {t:"Freemium pricing", d:"A free core app with paid upgrades or premium perks"},
+      {t:"Push notification", d:"A message sent to a user's phone, often timed or location-triggered"},
+      {t:"Geo-fencing", d:"Triggering an offer when a user crosses a virtual boundary around a place"},
+      {t:"M-commerce", d:"Buying and selling goods or services through a mobile device"},
+      {t:"App stickiness", d:"How well an app keeps users coming back instead of uninstalling"},
+      {t:"Two-way communication", d:"The feature that separates mobile marketing from a one-way TV or print ad"}
+    ]
+  };
+
+  const sortItems = [
+    {txt:"MoMo holds rich first-party data on what each user buys and pays for.", a:"S"},
+    {txt:"Vietnam's smartphone penetration and online spending keep rising fast.", a:"O"},
+    {txt:"Many users delete a retail app within a week of installing it.", a:"W"},
+    {txt:"Stricter app-tracking and privacy rules limit how brands target ads.", a:"T"},
+    {txt:"The Coffee House app links loyalty points directly to in-store orders.", a:"S"},
+    {txt:"A new app needs costly ongoing development and maintenance.", a:"W"},
+    {txt:"5G and AR open the door to richer in-app brand experiences.", a:"O"},
+    {txt:"Shopee, Lazada and Tiki compete fiercely for the same attention.", a:"T"}
+  ];
+
+  const mcq = [
+    {q:"On mobile, which factor does Chen (2018) say matters <em>less</em> as a standalone driver because location limits disappear?",
+     opts:["Product","Price","Place","Promotion"], correct:2,
+     exp:"<b>Place.</b> When customers can buy from anywhere, the physical 'where' of shopping loses importance as a standalone lever."},
+    {q:"A push offer that says \"Buy 1 Get 1 free, within 500m, 2–4pm only\" is strongest because it combines…",
+     opts:["A bigger ad budget","Timing and location targeting","A longer message","A celebrity endorsement"], correct:1,
+     exp:"<b>Timing × location.</b> Tong et al. (2020) note this combination can multiply coupon redemption versus untargeted sends."},
+    {q:"In a SWOT analysis, which pair is <em>internal</em> to the brand?",
+     opts:["Strengths &amp; Weaknesses","Opportunities &amp; Threats","Strengths &amp; Threats","Weaknesses &amp; Opportunities"], correct:0,
+     exp:"<b>Strengths &amp; Weaknesses</b> are internal (the brand controls them). Opportunities &amp; Threats are external market forces."},
+    {q:"\"The Coffee House app offers order-ahead, loyalty points and app-only drinks.\" This is mainly an example of which P?",
+     opts:["Price","Place","Product","Promotion"], correct:2,
+     exp:"<b>Product.</b> The app and its features are part of the product offering itself (Tong et al., 2020)."}
+  ];
+
+  /* ---------- state ---------- */
+  const state = {A:{sel:null, matched:0}};
+
+  function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+  /* ---------- matcher ---------- */
+  function buildMatch(key){
+    const set = matchSets[key];
+    const termWrap = document.getElementById(key+"-terms");
+    const defWrap = document.getElementById(key+"-defs");
+    termWrap.innerHTML=""; defWrap.innerHTML="";
+    state[key]={sel:null, matched:0};
+    set.forEach((p,i)=>{
+      const b=document.createElement("button");
+      b.className="opt"; b.type="button"; b.dataset.id=i; b.dataset.role="term";
+      b.innerHTML='<span class="pin">'+(i+1)+'</span>'+p.t;
+      b.onclick=()=>selectTerm(key,b,i);
+      termWrap.appendChild(b);
+    });
+    shuffle(set.map((p,i)=>i)).forEach(i=>{
+      const b=document.createElement("button");
+      b.className="opt"; b.type="button"; b.dataset.id=i; b.dataset.role="def";
+      b.textContent=set[i].d;
+      b.onclick=()=>selectDef(key,b,i);
+      defWrap.appendChild(b);
+    });
+    updateMatchScore(key);
+  }
+  function selectTerm(key,btn,i){
+    if(btn.classList.contains("matched"))return;
+    document.querySelectorAll('#'+key+'-terms .opt').forEach(o=>o.classList.remove('sel'));
+    if(state[key].sel===i){state[key].sel=null;return;}
+    state[key].sel=i; btn.classList.add('sel');
+  }
+  function selectDef(key,btn,i){
+    if(btn.classList.contains("matched"))return;
+    const sel=state[key].sel;
+    if(sel===null){flash(btn);return;}
+    const termBtn=document.querySelector('#'+key+'-terms .opt[data-id="'+sel+'"]');
+    if(sel===i){
+      termBtn.classList.remove('sel'); termBtn.classList.add('matched'); termBtn.disabled=true;
+      btn.classList.add('matched'); btn.disabled=true;
+      state[key].sel=null; state[key].matched++;
+      updateMatchScore(key);
+    } else {
+      btn.classList.add('wrong'); termBtn.classList.add('wrong');
+      setTimeout(()=>{btn.classList.remove('wrong');termBtn.classList.remove('wrong','sel');},380);
+      state[key].sel=null;
+    }
+  }
+  function flash(btn){btn.classList.add('wrong');setTimeout(()=>btn.classList.remove('wrong'),380);}
+  function updateMatchScore(key){
+    const total=matchSets[key].length;
+    document.getElementById('score'+key).textContent=state[key].matched+' / '+total+' matched';
+    const done=document.getElementById('done'+key);
+    if(state[key].matched===total){done.textContent='🎉 All matched — nicely done!';}
+    else{done.textContent='';}
+  }
+
+  /* ---------- swot sort ---------- */
+  let sortDone=0;
+  const sortShuffled = shuffle(sortItems);
+  function buildSort(){
+    const wrap=document.getElementById("B-items");
+    wrap.innerHTML=""; sortDone=0;
+    sortShuffled.forEach((it,idx)=>{
+      const row=document.createElement("div");
+      row.className="sort-item"; row.dataset.idx=idx;
+      const txt=document.createElement("div"); txt.className="txt"; txt.textContent=it.txt;
+      const btns=document.createElement("div"); btns.className="cat-btns";
+      ["S","W","O","T"].forEach(c=>{
+        const cb=document.createElement("button");
+        cb.className="cat-btn"; cb.type="button"; cb.textContent=c;
+        cb.onclick=()=>answerSort(row,cb,it,c);
+        btns.appendChild(cb);
+      });
+      const verdict=document.createElement("span"); verdict.className="verdict";
+      row.appendChild(txt); row.appendChild(btns); row.appendChild(verdict);
+      wrap.appendChild(row);
+    });
+    updateSortScore();
+  }
+  function answerSort(row,cb,it,c){
+    if(row.classList.contains("done"))return;
+    if(c===it.a){
+      cb.classList.add("good");
+      row.classList.add("done");
+      row.querySelectorAll(".cat-btn").forEach(b=>b.disabled=true);
+      row.querySelector(".verdict").textContent="✓ Correct";
+      row.querySelector(".verdict").classList.add("ok");
+      sortDone++; updateSortScore();
+    } else {
+      cb.classList.add("bad");
+      setTimeout(()=>cb.classList.remove("bad"),380);
+    }
+  }
+  function updateSortScore(){
+    document.getElementById("scoreB").textContent=sortDone+' / '+sortItems.length+' sorted';
+    document.getElementById("doneB").textContent = sortDone===sortItems.length ? '🎉 All sorted correctly!' : '';
+  }
+
+  /* ---------- mcq ---------- */
+  let mcqDone=0;
+  function buildMCQ(){
+    const wrap=document.getElementById("C-mcq");
+    wrap.innerHTML=""; mcqDone=0;
+    mcq.forEach((m,qi)=>{
+      const box=document.createElement("div"); box.className="mcq";
+      const q=document.createElement("p"); q.className="q";
+      q.innerHTML='<span class="qn">Q'+(qi+1)+'.</span>'+m.q; box.appendChild(q);
+      m.opts.forEach((opt,oi)=>{
+        const c=document.createElement("button");
+        c.className="choice"; c.type="button"; c.innerHTML=opt;
+        c.onclick=()=>answerMCQ(box,c,m,oi,qi);
+        box.appendChild(c);
+      });
+      const ex=document.createElement("div"); ex.className="explain"; ex.innerHTML=m.exp;
+      box.appendChild(ex);
+      wrap.appendChild(box);
+    });
+    updateMCQScore();
+  }
+  const answered=new Set();
+  function answerMCQ(box,btn,m,oi,qi){
+    const choices=box.querySelectorAll(".choice");
+    if(oi===m.correct){
+      btn.classList.add("correct");
+      choices.forEach(c=>c.disabled=true);
+      box.querySelector(".explain").classList.add("show");
+      if(!answered.has(qi)){answered.add(qi); mcqDone++; updateMCQScore();}
+    } else {
+      btn.classList.add("incorrect"); btn.disabled=true;
+    }
+  }
+  function updateMCQScore(){
+    document.getElementById("scoreC").textContent=mcqDone+' / '+mcq.length+' answered';
+  }
+
+  /* ---------- public ---------- */
+  function reset(key){buildMatch(key);}
+  function resetSort(){
+    // reshuffle order on reset
+    for(let i=sortShuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[sortShuffled[i],sortShuffled[j]]=[sortShuffled[j],sortShuffled[i]];}
+    buildSort();
+  }
+
+  document.addEventListener("DOMContentLoaded",()=>{
+    buildMatch("A"); buildSort(); buildMCQ();
+  });
+
+  return {reset, resetSort};
+})();
+</script>
+</body>
+</html>
